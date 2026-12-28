@@ -8,6 +8,12 @@ This project analyses PhonePe Pulse transaction and user data from 2018 to 2022 
 
 The objective is to transform raw payment data into meaningful business insights through interactive dashboards, geographical maps, KPIs and trend analysis.
 
+## Live Interactive Dashboard
+
+Explore the interactive PhonePe Pulse dashboard here:
+
+https://public.tableau.com/shared/JC73Z6RPF?:display_count=n&:origin=viz_share_link
+
 ## Objectives
 
 - Analyse state-wise and district-wise digital payment transactions.
